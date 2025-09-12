@@ -1,33 +1,76 @@
 <!DOCTYPE html>
 <html>
+
 <head>
   <title>ColorfulTables</title>
   <style>
+    body {
+      background-color: red;
+      padding: 25px;
+    }
 
+    h1, h2 {
+      text-align: center;
+      font-family: 'Courier New', Courier, monospace;
+      margin: 25px;
+    }
+
+    table {
+      width: 100%;
+    }
+
+    table {
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+border: greenyellow solid 6px
+    }
+
+    th {
+      background-color: black;
+      color: yellow;
+      text-align: left;
+      text-decoration: underline;
+    }
+
+    .odd {
+      background-color: aliceblue;
+    }
+
+    td {
+      padding: 20px;
+    }
   </style>
 </head>
+
 <body>
 
   <h1>Contact Us</h1>
 
   <!-- Add a NEW h2 that says Main Office here -->
-   <h2>Main Office</h2>
+  <h2>Main Office</h2>
 
   <!-- Add your NEW table here -->
-   <table>
+  <table id="tble1">
     <tr>
       <th>Name</th>
       <th>Title</th>
     </tr>
-   </table>
+    <tr class="odd">
+      <td>Lucy</td>
+      <td>CEO</td>
+    </tr>
+    <tr>
+      <td>Zoey</td>
+      <td>Treasurer</td>
+    </tr>
+  </table>
 
-  
+
 
   <h2>
     Columbus Staff
   </h2>
 
-  <table>
+  <table id="tble2">
     <tr>
       <th>Name</th>
       <th>Job Title</th>
@@ -48,13 +91,13 @@
     </tr>
   </table>
   <img src="DanceBot-3-Med (1).gif" alt="dancing robot with cute eyes">
- 
+
 
   <h2>
     Hilliard Staff
   </h2>
 
-  <table>
+  <table id="tble3">
     <tr>
       <th>Name</th>
       <th>Phone</th>
@@ -111,7 +154,7 @@
     New Albany Staff
   </h2>
 
-  <table>
+  <table id="tble4">
     <tr>
       <th>Name</th>
       <th>Phone</th>
@@ -141,4 +184,5 @@
   <img src="dancing-banana.gif" alt="dancing banana with eyes">
 
 </body>
+
 </html>
